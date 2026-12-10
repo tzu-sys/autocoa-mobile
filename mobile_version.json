@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.0-beta17",
+  "versionCode": 21,
+  "versionName": "1.0.0-beta18",
   "updatedAt": "2026-12-10",
-  "changelog": "1. Sổ Tay: bỏ quét màu, tap thẳng 5 lần vào nút nhận nhiệm vụ hoàn thành (2525, 455) rồi nhận mốc quà 20 -> 80.\n2. Đầy đủ 6 mục Daily + Chinh Phạt + Ngục Tối + Đổi 12 NV.",
+  "changelog": "1. Sổ Tay: tăng số lần tap nhận nhiệm vụ hoàn thành lên 6 lần rồi nhận mốc 20 -> 80.\n2. Bỏ mục Dùng Pin khỏi chuỗi Daily (còn 5 mục: Phúc lợi, Hạm đội, Hòm thư, Kho vàng, Sổ tay).",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
