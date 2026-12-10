@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.0-beta15",
+  "versionCode": 19,
+  "versionName": "1.0.0-beta16",
   "updatedAt": "2026-12-10",
-  "changelog": "1. Nâng cấp Sổ Tay: tự nhận diện màu vàng phát sáng của các nhiệm vụ đã hoàn thành và bấm nhận hết (tối đa 5 lượt) rồi mới nhận mốc 20 -> 80.\n2. Giữ đầy đủ 6 mục Daily + Chinh Phạt + Ngục Tối + Đổi 12 NV.",
+  "changelog": "1. Sửa dứt điểm Sổ Tay: chờ giao diện Sổ Tay load xong hoàn toàn + kết hợp quét màu vàng & White-Mask hộp quà (tối đa 5 lượt) trước khi nhận mốc 20 -> 80.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
