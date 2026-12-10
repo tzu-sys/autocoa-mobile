@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.0-beta13",
+  "versionCode": 17,
+  "versionName": "1.0.0-beta14",
   "updatedAt": "2026-12-10",
-  "changelog": "1. Sửa chuẩn 100% vị trí & mẫu ảnh icon Hòm Thư (y=894 thay vì y=800).\n2. Giữ đầy đủ nút Cập nhật trong app + 6 mục Daily + Chinh Phạt + Ngục Tối + Đổi 12 NV.",
+  "changelog": "1. Sửa chuẩn tọa độ & Mắt Thần nhận nhiệm vụ Sổ Tay (y=455/630/805) trước khi nhận mốc 20-80.\n2. Sửa chuẩn icon Hòm Thư + Điểm Danh Hạm Đội + Nút Cập nhật trong app.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
