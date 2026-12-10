@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.0-beta14",
+  "versionCode": 18,
+  "versionName": "1.0.0-beta15",
   "updatedAt": "2026-12-10",
-  "changelog": "1. Sửa chuẩn tọa độ & Mắt Thần nhận nhiệm vụ Sổ Tay (y=455/630/805) trước khi nhận mốc 20-80.\n2. Sửa chuẩn icon Hòm Thư + Điểm Danh Hạm Đội + Nút Cập nhật trong app.",
+  "changelog": "1. Nâng cấp Sổ Tay: tự nhận diện màu vàng phát sáng của các nhiệm vụ đã hoàn thành và bấm nhận hết (tối đa 5 lượt) rồi mới nhận mốc 20 -> 80.\n2. Giữ đầy đủ 6 mục Daily + Chinh Phạt + Ngục Tối + Đổi 12 NV.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
