@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.0-beta18",
+  "versionCode": 22,
+  "versionName": "1.0.0-beta19",
   "updatedAt": "2026-12-10",
-  "changelog": "1. Sổ Tay: tăng số lần tap nhận nhiệm vụ hoàn thành lên 6 lần rồi nhận mốc 20 -> 80.\n2. Bỏ mục Dùng Pin khỏi chuỗi Daily (còn 5 mục: Phúc lợi, Hạm đội, Hòm thư, Kho vàng, Sổ tay).",
+  "changelog": "1. Thêm tính năng Dùng Vé Sạp Bất Ngờ (chọn lá giữa -> tắt popup giảm giá -> Chia Sẻ).\n2. Thêm tính năng Dùng Vé Số / Vé Mật Thất Lạc (tự tìm trong Balo -> bấm Đặt x5 vé -> tắt [X]).\n3. Tích hợp 47 mẫu ảnh OpenCV + đầy đủ Daily + Chinh Phạt + Ngục Tối + Đổi 12 NV.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
