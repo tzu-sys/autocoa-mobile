@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.0.0-beta19",
-  "updatedAt": "2026-12-10",
-  "changelog": "1. Thêm tính năng Dùng Vé Sạp Bất Ngờ (chọn lá giữa -> tắt popup giảm giá -> Chia Sẻ).\n2. Thêm tính năng Dùng Vé Số / Vé Mật Thất Lạc (tự tìm trong Balo -> bấm Đặt x5 vé -> tắt [X]).\n3. Tích hợp 47 mẫu ảnh OpenCV + đầy đủ Daily + Chinh Phạt + Ngục Tối + Đổi 12 NV.",
+  "versionCode": 23,
+  "versionName": "1.0.0-beta20",
+  "updatedAt": "2026-12-11",
+  "changelog": "1. Nâng cấp toàn diện Vision-First đa thiết bị (chạy chuẩn trên mọi điện thoại tai thỏ/đục lỗ như Xiaomi 17T, RedMagic, Samsung... và giả lập LDPlayer).\n2. Tự động học tỷ lệ UI (0.75x - 1.35x) + Tự dò tâm Joystick góc dưới trái.\n3. Bổ sung 8 mẫu ảnh nút Sảnh/Menu/Balo/Bánh răng/Boss 3 + hỗ trợ chip x86_64 cho LDPlayer.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
