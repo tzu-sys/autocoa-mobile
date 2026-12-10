@@ -1,0 +1,7 @@
+{
+  "versionCode": 15,
+  "versionName": "1.0.0-beta12",
+  "updatedAt": "2026-12-10",
+  "changelog": "1. Tích hợp nút Kiểm tra & Tự động cập nhật ngay trong app.\n2. Sửa icon Hòm Thư (White-Mask) + ensureMenuOpen chống đóng nhầm Menu.\n3. Sửa Điểm Danh Hạm Đội: tự tap tắt bảng CHÚC MỪNG NHẬN ĐƯỢC trước khi đóng [X].\n4. Đầy đủ 6 mục Daily + Chinh Phạt + Ngục Tối + Đổi 12 nhân vật.",
+  "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
+}
