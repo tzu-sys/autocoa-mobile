@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.0-beta26",
+  "versionCode": 30,
+  "versionName": "1.0.0-beta27",
   "updatedAt": "2026-12-11",
-  "changelog": "1. Tối ưu tốc độ Mắt Thần gấp 3-4 lần: khóa scale quanh tỷ lệ máy sau khi nhận diện (vẫn dò đủ 8 scale lúc đầu cho mọi ĐT & LDPlayer).\n2. Bảng Phần Thưởng: convert ảnh 1 lần/frame + khoanh vùng ROI + chạm tắt ngay khi thấy bảng quà để tránh hết giờ trên máy chậm.\n3. Kiểm tra đã về Sảnh Chính trước bước thoát ải để không bị lệch hoạt động.\n4. Hạ Siêu Nhanh xuống 0.35x và rút ngắn nhịp quét.",
+  "changelog": "1. Tăng tốc Mắt Thần toàn hệ thống gấp 4 lần nhờ thu nhỏ khung ảnh quét 0.5x trước khi khớp OpenCV.\n2. Nhớ tọa độ Joystick sau lần tìm đầu tiên trong phiên chạy (vẫn tự tìm theo màn hình từng máy, các lượt sau 0ms).\n3. Bảng Phần Thưởng trong ải dùng chế độ Siêu Nhẹ (0.5x + 1 scale duy nhất đã học, lặp 150ms, giãn kiểm tra sảnh 5s) để chạm tắt ngay lập tức không bị miss.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
