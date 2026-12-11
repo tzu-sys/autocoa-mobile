@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.0.0-beta23",
+  "versionCode": 27,
+  "versionName": "1.0.0-beta24",
   "updatedAt": "2026-12-11",
-  "changelog": "1. Cải tiến nhận diện trạng thái Đã tích / Chưa tích của ô Thưởng gấp 4 (mở rộng vùng quét cam co giãn theo DPI, ngưỡng >= 8% cam) để không bao giờ bấm nhầm thành bỏ tích khi tài khoản đã tích sẵn.",
+  "changelog": "1. Chuyển tự động tích Gấp 4 vào ngay trong bảng CHUẨN BỊ CHIẾN ĐẤU (kiểm tra dấu tích xanh lá ✓, chưa tích mới bấm rồi bấm CHUẨN BỊ) — chuẩn chung cho cả Chinh Phạt, Ngục Tối và Cột Thủy Tinh trên mọi điện thoại & LDPlayer.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
