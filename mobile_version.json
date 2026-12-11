@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "1.0.0-beta22",
+  "versionCode": 26,
+  "versionName": "1.0.0-beta23",
   "updatedAt": "2026-12-11",
-  "changelog": "1. Nâng cấp ô tích Thưởng gấp 4 sang Mắt Thần White-Mask (tự tìm đúng ô trên mọi điện thoại & LDPlayer).\n2. Sửa dứt điểm bấm Tab Bình Thuốc (ô số 4) trong Balo khi dùng Vé Sạp & Vé Số.\n3. Sửa nhanh nút CHUẨN BỊ & TỪ CHỐI + khóa vùng Boss 3.",
+  "changelog": "1. Cải tiến nhận diện trạng thái Đã tích / Chưa tích của ô Thưởng gấp 4 (mở rộng vùng quét cam co giãn theo DPI, ngưỡng >= 8% cam) để không bao giờ bấm nhầm thành bỏ tích khi tài khoản đã tích sẵn.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
