@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.0-beta24",
+  "versionCode": 28,
+  "versionName": "1.0.0-beta25",
   "updatedAt": "2026-12-11",
-  "changelog": "1. Chuyển tự động tích Gấp 4 vào ngay trong bảng CHUẨN BỊ CHIẾN ĐẤU (kiểm tra dấu tích xanh lá ✓, chưa tích mới bấm rồi bấm CHUẨN BỊ) — chuẩn chung cho cả Chinh Phạt, Ngục Tối và Cột Thủy Tinh trên mọi điện thoại & LDPlayer.",
+  "changelog": "1. Nâng cấp Chờ theo Mắt Thần (Vision-Driven Wait) cho máy yếu & LDPlayer: không khóa cứng thời gian load ngắn (Sảnh 120s, List NV 90s, Vào ải 90s kèm phát hiện văng phòng sớm, Boss 10 phút).\n2. Thêm waitAndTapTemplate đợi nút hiện xong mới bấm ở các màn chuyển cảnh Lối Chơi / Chinh Phạt / Ngục Tối.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
