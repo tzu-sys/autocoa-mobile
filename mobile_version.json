@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.0.0-beta20",
+  "versionCode": 25,
+  "versionName": "1.0.0-beta22",
   "updatedAt": "2026-12-11",
-  "changelog": "1. Nâng cấp toàn diện Vision-First đa thiết bị (chạy chuẩn trên mọi điện thoại tai thỏ/đục lỗ như Xiaomi 17T, RedMagic, Samsung... và giả lập LDPlayer).\n2. Tự động học tỷ lệ UI (0.75x - 1.35x) + Tự dò tâm Joystick góc dưới trái.\n3. Bổ sung 8 mẫu ảnh nút Sảnh/Menu/Balo/Bánh răng/Boss 3 + hỗ trợ chip x86_64 cho LDPlayer.",
+  "changelog": "1. Nâng cấp ô tích Thưởng gấp 4 sang Mắt Thần White-Mask (tự tìm đúng ô trên mọi điện thoại & LDPlayer).\n2. Sửa dứt điểm bấm Tab Bình Thuốc (ô số 4) trong Balo khi dùng Vé Sạp & Vé Số.\n3. Sửa nhanh nút CHUẨN BỊ & TỪ CHỐI + khóa vùng Boss 3.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
