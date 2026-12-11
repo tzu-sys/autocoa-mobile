@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "1.0.0-beta25",
+  "versionCode": 29,
+  "versionName": "1.0.0-beta26",
   "updatedAt": "2026-12-11",
-  "changelog": "1. Nâng cấp Chờ theo Mắt Thần (Vision-Driven Wait) cho máy yếu & LDPlayer: không khóa cứng thời gian load ngắn (Sảnh 120s, List NV 90s, Vào ải 90s kèm phát hiện văng phòng sớm, Boss 10 phút).\n2. Thêm waitAndTapTemplate đợi nút hiện xong mới bấm ở các màn chuyển cảnh Lối Chơi / Chinh Phạt / Ngục Tối.",
+  "changelog": "1. Tối ưu tốc độ Mắt Thần gấp 3-4 lần: khóa scale quanh tỷ lệ máy sau khi nhận diện (vẫn dò đủ 8 scale lúc đầu cho mọi ĐT & LDPlayer).\n2. Bảng Phần Thưởng: convert ảnh 1 lần/frame + khoanh vùng ROI + chạm tắt ngay khi thấy bảng quà để tránh hết giờ trên máy chậm.\n3. Kiểm tra đã về Sảnh Chính trước bước thoát ải để không bị lệch hoạt động.\n4. Hạ Siêu Nhanh xuống 0.35x và rút ngắn nhịp quét.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
