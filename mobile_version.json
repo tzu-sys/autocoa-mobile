@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "1.0.0-beta29",
+  "versionCode": 33,
+  "versionName": "1.0.0-beta30",
   "updatedAt": "2026-12-11",
-  "changelog": "1. Sửa lỗi không thoát Sổ Tay & Vé Sạp sau khi nhận xong: nâng cấp closeOverlayScreenToLobby dùng White-Mask quét nút [<] góc trên-trái (0..25% x 0..22%) và dấu [X] lặp tối đa 3 vòng tới khi về Sảnh Chính.\n2. Tự động chạm tắt bảng quà (nếu có) sau khi nhận mốc Sổ Tay 20-80 và sau khi bấm Chia Sẻ ở Vé Sạp trước khi thoát ra Sảnh.",
+  "changelog": "1. Sửa lỗi [!] Không mở được bảng Lối Chơi trên LDPlayer/máy khác dù Lối Chơi đã mở sẵn: nâng cấp isLoiChoiOpen() dùng White-Mask cho chữ [<- LỐI CHƠI] góc trên-trái (không bị ảnh hưởng bởi nền 3D mờ phía sau) kết hợp nhận diện thẻ [KHIÊU CHIẾN].",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
