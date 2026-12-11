@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "1.0.0-beta30",
+  "versionCode": 34,
+  "versionName": "1.0.0-beta31",
   "updatedAt": "2026-12-11",
-  "changelog": "1. Sửa lỗi [!] Không mở được bảng Lối Chơi trên LDPlayer/máy khác dù Lối Chơi đã mở sẵn: nâng cấp isLoiChoiOpen() dùng White-Mask cho chữ [<- LỐI CHƠI] góc trên-trái (không bị ảnh hưởng bởi nền 3D mờ phía sau) kết hợp nhận diện thẻ [KHIÊU CHIẾN].",
+  "changelog": "1. Tăng tốc vào ải Chinh Phạt & Ngục Tối: sau khi Mắt Thần mở xong bảng Lối Chơi ở Sảnh, các bước chọn Khiêu Chiến / Chinh Phạt / Boss 3 / Lập Đội / Thám Hiểm / Khiêu Chiến Nhóm / Ghép Cặp Nhanh dùng thẳng Tọa Độ Neo (0ms quét ảnh) như bản đầu.\n2. Giữ nguyên Mắt Thần tại 4 điểm chốt: Sảnh, bảng Chuẩn Bị + tích Gấp 4, Joystick, và Bảng Phần Thưởng Siêu Nhẹ.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
