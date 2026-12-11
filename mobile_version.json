@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "1.0.0-beta27",
+  "versionCode": 31,
+  "versionName": "1.0.0-beta28",
   "updatedAt": "2026-12-11",
-  "changelog": "1. Tăng tốc Mắt Thần toàn hệ thống gấp 4 lần nhờ thu nhỏ khung ảnh quét 0.5x trước khi khớp OpenCV.\n2. Nhớ tọa độ Joystick sau lần tìm đầu tiên trong phiên chạy (vẫn tự tìm theo màn hình từng máy, các lượt sau 0ms).\n3. Bảng Phần Thưởng trong ải dùng chế độ Siêu Nhẹ (0.5x + 1 scale duy nhất đã học, lặp 150ms, giãn kiểm tra sảnh 5s) để chạm tắt ngay lập tức không bị miss.",
+  "changelog": "1. Sửa lỗi không tìm thấy Vé Số (Vé Mật Thất Lạc) & Vé Sạp trong Túi Đồ: mở rộng vùng quét ROI (x: 45%..100%) bao trọn toàn bộ lưới ô túi đồ trên mọi máy & LDPlayer, hạ ngưỡng nhận diện (0.56) để không bị lệch bởi số lượng vật phẩm, thêm retry 4 lần.\n2. Mở Tab Bình Thuốc bằng waitAndTapTemplate (với ROI 50%..100%) để đợi túi đồ load xong rồi mới bấm tab.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
