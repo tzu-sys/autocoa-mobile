@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "1.0.0-beta32",
-  "updatedAt": "2026-12-11",
-  "changelog": "1. Cân bằng tốc độ và độ chuẩn cho mọi máy/LDPlayer: đưa Mắt Thần 0.5x (waitAndTapTemplate, timeout 3.5s thay vì 15s) quay lại cho các nút Chinh Phạt / Ngục Tối / Ghép Cặp Nhanh để đợi nút hiện xong mới bấm đúng tâm, không bị bấm hụt hay lệch.\n2. Nâng hệ số SpeedMode: An Toàn (1.20x), Chuẩn Nhanh (0.80x), Siêu Nhanh (0.50x) kèm tăng thời gian nghỉ chuyển cảnh (750-900ms) để game kịp chạy xong hiệu ứng.",
+  "versionCode": 36,
+  "versionName": "1.0.0-beta33",
+  "updatedAt": "2026-12-12",
+  "changelog": "1. Giao diện Kế hoạch 12 Nhân Vật kiểu PC: thêm hàng ô tích chung (Tất cả | CP | Ngục | Cõi | Daily) và ô tích từng nhân vật; mục CP và Ngục vẫn giữ ô nhập số lượt chạy, mục Cõi và Daily chỉ cần tích chọn.\n2. Bổ sung 5 lớp chống kẹt & lệch dây chuyền từ bản PC: tăng minWaitMs 2.2s & postBuffer 0.8s-1.2s khi nhận diện Sảnh/List NV ổn định 2 nhịp, tự dọn popup trong lúc chờ, và thêm recoverToLobby() tự thoát về Sảnh Chính sau mỗi hoạt động nếu bị kẹt.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
