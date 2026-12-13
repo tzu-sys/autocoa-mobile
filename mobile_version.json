@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "1.0.0-beta39",
+  "versionCode": 43,
+  "versionName": "1.0.0-beta40",
   "updatedAt": "2026-12-13",
-  "changelog": "1. Nâng cấp nút Tọa Độ thành Menu Set Từng Nút + Checklist Tiến Độ (dành riêng cho máy tai thỏ/thụt lề):\n   - Chia 5 nhóm nút rõ ràng, bấm thẳng tên nút cần chỉnh để kéo tâm chữ thập & lưu.\n   - Báo tiến độ cốt lõi (ví dụ 16/16 nút) -> báo ĐỦ TỌA ĐỘ để quay lại bấm CHẠY.\n2. Tự động ưu tiên dùng tọa độ bạn đã tự set trong quy trình chạy (không bị Mắt Thần quét nhầm).\n3. Giữ nguyên 100% tọa độ cũ khi cập nhật bản mới và tự thông báo nếu bản cập nhật mới có thêm tọa độ nút mới cần lấy.",
+  "changelog": "1. Nâng cấp lấy tọa độ sang Chạm Trực Tiếp (Tap-to-Pick): chọn tên nút trong danh sách Tọa Độ -> tự ẩn bảng nổi -> chạm thẳng 1 cái vào đúng icon trên màn hình game (lấy được mọi góc cạnh, tai thỏ/đục lỗ không bị kẹt viền như kéo chữ thập).\n2. Tự động lưu, đánh dấu ✓ và quay lại danh sách ngay sau mỗi lần chạm.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
