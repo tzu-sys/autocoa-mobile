@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "1.0.0-beta40",
+  "versionCode": 44,
+  "versionName": "1.0.0-beta41",
   "updatedAt": "2026-12-13",
-  "changelog": "1. Nâng cấp lấy tọa độ sang Chạm Trực Tiếp (Tap-to-Pick): chọn tên nút trong danh sách Tọa Độ -> tự ẩn bảng nổi -> chạm thẳng 1 cái vào đúng icon trên màn hình game (lấy được mọi góc cạnh, tai thỏ/đục lỗ không bị kẹt viền như kéo chữ thập).\n2. Tự động lưu, đánh dấu ✓ và quay lại danh sách ngay sau mỗi lần chạm.",
+  "changelog": "1. Bổ sung lại nút 'Bánh răng Cài Đặt' (btn_cai_dat_gear) vào danh sách Lấy Tọa Độ (nhóm 1. Sảnh & Menu) và tiến độ cốt lõi 16/16 nút.\n2. Đã rà soát toàn bộ danh sách nút trong ConfigStore khớp 100%.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
