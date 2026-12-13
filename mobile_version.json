@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "1.0.0-beta41",
+  "versionCode": 45,
+  "versionName": "1.0.0-beta42",
   "updatedAt": "2026-12-13",
-  "changelog": "1. Bổ sung lại nút 'Bánh răng Cài Đặt' (btn_cai_dat_gear) vào danh sách Lấy Tọa Độ (nhóm 1. Sảnh & Menu) và tiến độ cốt lõi 16/16 nút.\n2. Đã rà soát toàn bộ danh sách nút trong ConfigStore khớp 100%.",
+  "changelog": "1. Sửa triệt để lỗi mất/lệch tọa độ mới lấy:\n   - MainActivity tự đồng bộ lại customCoords trong onResume() & saveUiToConfig(), không bao giờ ghi đè xóa mất tọa độ vừa lấy ở Bảng Nổi.\n   - Đồng bộ hàm anchorPoint() giữa toScreenPoint() và fromScreenPoint() trong CoordMapper để tọa độ chạm lưu vào luôn khớp 100% lúc chạy trên máy tai thỏ/thụt lề.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
