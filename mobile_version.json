@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "1.0.0-beta36",
+  "versionCode": 40,
+  "versionName": "1.0.0-beta37",
   "updatedAt": "2026-12-13",
-  "changelog": "1. Sửa lỗi Ngục Tối bấm nhầm sang KHIÊU CHIẾN ĐƠN (đỏ): khoanh vùng ROI chặt cho nút đen KHIÊU CHIẾN NHÓM (x: 48%..77%, y: 80%..100%), loại bỏ hoàn toàn nút đỏ bên phải.\n2. Sửa lỗi Đổi Nhân Vật bấm nhầm vào Sổ Tay: cắt sạch dấu '!' đỏ khỏi lobby_btn_menu.png, đổi sang White-Mask dưới y=48% (tách biệt hẳn Sổ Tay) và thêm Neo Động theo 2 Kiếm / Sổ Tay.",
+  "changelog": "1. Tổng rà soát & làm sạch toàn bộ icon Sảnh khỏi dấu '!' đỏ (Cửa hàng lobby_icon_shop, Sổ tay lobby_icon_so_tay, 2 Kiếm, Menu <) -> nhận diện ổn định bất kể có thông báo đỏ hay không.\n2. Khoanh chặt vùng quét ROI (giảm nhiễu & tăng tốc) cho toàn bộ các bước: List Nhân Vật, Chinh Phạt (Khiêu chiến / Tab CP / Boss 3 / Lập đội), Ngục Tối (Thám hiểm / Khiêu chiến nhóm), Ghép Cặp Nhanh.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
