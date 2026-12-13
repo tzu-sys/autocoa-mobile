@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "1.0.0-beta37",
+  "versionCode": 41,
+  "versionName": "1.0.0-beta38",
   "updatedAt": "2026-12-13",
-  "changelog": "1. Tổng rà soát & làm sạch toàn bộ icon Sảnh khỏi dấu '!' đỏ (Cửa hàng lobby_icon_shop, Sổ tay lobby_icon_so_tay, 2 Kiếm, Menu <) -> nhận diện ổn định bất kể có thông báo đỏ hay không.\n2. Khoanh chặt vùng quét ROI (giảm nhiễu & tăng tốc) cho toàn bộ các bước: List Nhân Vật, Chinh Phạt (Khiêu chiến / Tab CP / Boss 3 / Lập đội), Ngục Tối (Thám hiểm / Khiêu chiến nhóm), Ghép Cặp Nhanh.",
+  "changelog": "1. Tự động đo & bù lề thụt vào (Auto Safe-Area Inset) ngay tại tầng gốc CoordMapper cho mọi máy đục lỗ/tai thỏ/thụt lề:\n   - Đọc trực tiếp vùng khuyết Android (DisplayCutout safeInsetLeft/Right).\n   - Tự hiệu chỉnh thêm độ thụt lề thực tế từ Mắt Thần Sảnh (lobby_icon_sword / lobby_icon_so_tay).\n   - Toàn bộ 40+ tọa độ neo mép trái & mép phải (Menu, Gear, Slot 1..12, Sổ tay, Tab Bình thuốc, Quay lại <) tự động dịch chuẩn vào khung game.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
