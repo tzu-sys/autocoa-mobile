@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "1.0.0-beta34",
-  "updatedAt": "2026-12-12",
-  "changelog": "1. Cắt lại chuẩn ảnh mẫu Vé Số / Vé Mật Thất Lạc (item_ve_mat.png): chỉ lấy phần lõi chiếc vé & bánh răng vàng bên trong ô, loại bỏ hoàn toàn viền cột ngoài cùng và số lượng góc dưới -> nhận diện chuẩn xác ở cả 5 cột (1, 2, 3, 4, 5) trên mọi máy & LDPlayer.",
+  "versionCode": 38,
+  "versionName": "1.0.0-beta35",
+  "updatedAt": "2026-12-13",
+  "changelog": "1. Sửa lỗi không bấm được icon 2 Kiếm (Chiến Đấu) trên điện thoại bị thụt lề / nền sáng: cắt sạch dấu '!' đỏ và nền thừa khỏi lobby_icon_sword.png.\n2. Bổ sung Neo Động (Dynamic Vision Anchor) trong tapSwordInLobby(): nếu nền sau 2 kiếm bị lóa sáng không bắt trực tiếp được, tự động bắt icon Sổ Tay/La bàn ngay phía trên rồi tính xuống +0.145*h để bấm chuẩn tâm 2 kiếm trên mọi máy thụt lề.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
