@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "1.0.0-beta42",
-  "updatedAt": "2026-12-13",
-  "changelog": "1. Sửa triệt để lỗi mất/lệch tọa độ mới lấy:\n   - MainActivity tự đồng bộ lại customCoords trong onResume() & saveUiToConfig(), không bao giờ ghi đè xóa mất tọa độ vừa lấy ở Bảng Nổi.\n   - Đồng bộ hàm anchorPoint() giữa toScreenPoint() và fromScreenPoint() trong CoordMapper để tọa độ chạm lưu vào luôn khớp 100% lúc chạy trên máy tai thỏ/thụt lề.",
+  "versionCode": 46,
+  "versionName": "1.0.0-beta43",
+  "updatedAt": "2026-12-16",
+  "changelog": "1. Áp dụng đầy đủ các lớp chống kẹt ải từ bản PC sang Mobile:\n   - openLoiChoi() thử tối đa 5 lần kèm tự dọn popup/bảng lạ.\n   - matchmakeWithReset() ghép cặp 2 tầng: trượt 3 lần trong phòng tự thoát về Sảnh mở lại phòng mới (tối đa 3 vòng).\n   - runDungeonTurns() giữ nguyên lượt (không trừ lượt oan) và tự thoát phòng về Sảnh khi bị đồng đội hủy ghép.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
