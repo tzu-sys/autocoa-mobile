@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "1.0.0-beta46",
+  "versionCode": 50,
+  "versionName": "1.0.0-beta47",
   "updatedAt": "2026-12-17",
-  "changelog": "1. Thêm Mắt Thần tự tìm 2 mũi tên [↑] Nạp Vàng Thường & Nạp Vàng Khóa (daily_nap_vang_arrow.png) với 2 vùng quét tách biệt trên/dưới -> mọi dòng máy & LDPlayer đều tự bấm trúng mà không cần lấy tọa độ tay (nếu đã set tay vẫn ưu tiên dùng tọa độ tay).",
+  "changelog": "1. Sửa triệt để lỗi Joystick kéo lệch sang phải:\n   - Trong AutoCoaAccessibilityService.holdJoystick(), bỏ dao động ngang (wiggle dx), chuyển sang dao động dọc (dy = -6px -> 0) dọc theo đúng 1 trục X duy nhất -> kéo thẳng 100% lên trên.\n   - Cập nhật tọa độ mặc định joystick_center chuẩn (0.386f, -0.212f) và nâng ngưỡng Mắt Thần Joystick lên 0.66 (chỉ lưu nhớ khi score >= 0.72) để tránh bắt nhầm hiệu ứng sàn 3D.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
