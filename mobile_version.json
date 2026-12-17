@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "1.0.0-beta45",
+  "versionCode": 49,
+  "versionName": "1.0.0-beta46",
   "updatedAt": "2026-12-17",
-  "changelog": "1. Bổ sung đầy đủ các nút còn thiếu vào mục Lấy Tọa Độ: Tâm Joystick di chuyển (joystick_center), Mũi tên Nạp Vàng Thường, Mũi tên Nạp Vàng Khóa, Tab Gói/Gói Tuần/Phúc Lợi Ngày, Nút Bỏ Qua.\n2. Sửa lỗi Joystick đi chéo trên máy thụt lề: ưu tiên dùng tọa độ Joystick bạn tự chạm (nếu đã set), giảm độ rung ngang khi giữ trục thẳng xuống còn 4px.\n3. Tăng thời gian chờ mở bảng Nạp Vàng (1150ms) trước khi bấm 2 mũi tên.",
+  "changelog": "1. Thêm Mắt Thần tự tìm 2 mũi tên [↑] Nạp Vàng Thường & Nạp Vàng Khóa (daily_nap_vang_arrow.png) với 2 vùng quét tách biệt trên/dưới -> mọi dòng máy & LDPlayer đều tự bấm trúng mà không cần lấy tọa độ tay (nếu đã set tay vẫn ưu tiên dùng tọa độ tay).",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
