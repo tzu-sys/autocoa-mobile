@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "1.0.0-beta44",
-  "updatedAt": "2026-12-16",
-  "changelog": "1. Sửa triệt để lỗi treo 10 phút trong ải do miss Bảng Phần Thưởng:\n   - Dùng White-Mask cho chữ trắng 'Phần thưởng' (miễn nhiễm nền 3D mờ phía sau) + bỏ khóa cứng 1 scale 1.0x khi máy chưa học tỷ lệ.\n   - Kiểm tra thêm Cột Thủy Tinh (pillar_ghep_lai / pillar_thoat_pb) mỗi 3.5s trong lúc chờ thưởng để thoát/ghép lại ngay lập tức nếu bảng thưởng đã đóng.\n   - Hạ timeout tối đa từ 10 phút xuống 4 phút.",
+  "versionCode": 48,
+  "versionName": "1.0.0-beta45",
+  "updatedAt": "2026-12-17",
+  "changelog": "1. Bổ sung đầy đủ các nút còn thiếu vào mục Lấy Tọa Độ: Tâm Joystick di chuyển (joystick_center), Mũi tên Nạp Vàng Thường, Mũi tên Nạp Vàng Khóa, Tab Gói/Gói Tuần/Phúc Lợi Ngày, Nút Bỏ Qua.\n2. Sửa lỗi Joystick đi chéo trên máy thụt lề: ưu tiên dùng tọa độ Joystick bạn tự chạm (nếu đã set), giảm độ rung ngang khi giữ trục thẳng xuống còn 4px.\n3. Tăng thời gian chờ mở bảng Nạp Vàng (1150ms) trước khi bấm 2 mũi tên.",
   "apkUrl": "https://github.com/tzu-sys/autocoa-mobile/releases/latest/download/AutoCOA_Mobile_latest.apk"
 }
